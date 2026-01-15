@@ -1,0 +1,49 @@
+@import url("https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+body {
+  font-family: "Dancing Script", cursive;
+  color: red;
+}
+h1 {
+  padding-top: 2em;
+}
+h2 {
+  font-family: "Dancing Script", cursive;
+  color: grey;
+  border: 1px solid;
+  border-color: transparent;
+  padding-bottom: 2em;
+  border-bottom-color: gray;
+}
+h4 {
+  font-family: "Dancing Script", cursive;
+  color: grey;
+}
+a {
+  text-decoration: none;
+  font-family: "Nunito", sans-serif;
+  color: red;
+  border: 1px solid;
+  border-color: transparent;
+  border-right-color: gray;
+}
+figcaption {
+  text-align: center;
+}
+img {
+  display: block;
+  margin: auto;
+  padding: 1em;
+  box-shadow: 0px 3px 10px black;
+}
+p {
+  font-family: "Nunito", sans-serif;
+  color: gray;
+}
+ul {
+  list-style-type: none;
+  margin: 0;
+}
+ul li {
+  padding: 5em;
+  display: inline;
+}
